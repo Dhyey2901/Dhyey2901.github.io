@@ -55,12 +55,6 @@ const xp = [
    text:'Supervise staff and coordinate with venue teams at major events, including the Australian Open and the Formula 1 Grand Prix.'}
 ];
 
-const hds = [
-  ['Data Visualisation and Communication', 86], ['Data Mining', 84], ['Managing Semi-structured and Unstructured Data', 84],
-  ['Advanced Programming for Data Science', 83], ['Data Science Postgraduate Project', 82, '24 credit points'], ['Time Series Analysis', 81]
-];
-const yrs = [['2024', '73.5', '4 courses'], ['2025', '76.1', '8 courses, 4 High Distinctions'], ['2026', '79.3', '3 courses, 2 High Distinctions']];
-
 const skills = [
   ['AI and ML','Python, scikit-learn, TensorFlow, Hugging Face, RAG, LLM evaluation, embeddings'],
   ['Agents','LangGraph, Claude API, tool calling, ChromaDB, BM25, pgvector'],

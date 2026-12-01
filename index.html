@@ -155,12 +155,6 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc);backgr
 .ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
 .note{font-size:13px;color:var(--mute);margin:12px 0 0}
 .bh{font-size:20px;font-weight:500;letter-spacing:-.01em;margin:0 0 4px}
-.yrs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
-.yr{border-top:3px solid var(--track);padding-top:10px}
-.yr.top{border-color:var(--acc)}
-.yr b{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.yr span{color:var(--mute);font-size:14px}
-.scale .hd{position:absolute;top:10px;height:22px;right:0;background:color-mix(in oklab,var(--acc) 12%,transparent);border-radius:4px}
 .also{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:16px;margin-top:8px}
 .ghwrap{display:grid;gap:16px}
 .ghrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr));gap:16px}
@@ -263,14 +257,7 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band" id="education">
   <div class="wrap">
     <h2 class="sec">Education</h2>
-    <div class="board">
-      <div class="yrs" id="yrs"></div>
-      <h3 class="bh">Six High Distinctions</h3>
-      <p class="sub">Marks out of 100 on RMIT's scale. The shaded zone is High Distinction (80+).</p>
-      <div id="hds"></div>
-      <p class="note" style="margin-top:16px">Also Distinctions in Database Concepts (78), Practical Data Science with Python (77), Data Wrangling (76), Applied Analytics (75) and Cloud Computing (72). Yearly averages are credit-weighted, calculated from the official transcript.</p>
-    </div>
-    <div class="cols" style="margin-top:48px">
+    <div class="cols">
       <div>
         <h3 class="bh">Degrees and documents</h3>
         <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026</p></div></div>
@@ -462,14 +449,6 @@ document.getElementById('also').innerHTML = also.map(a => `<div class="card"><h4
 
 section('experience', () => {
 document.getElementById('xp').innerHTML = xp.map(x => `<div class="xp"><time>${x.when}</time><div><h3>${x.role}</h3><p class="org">${x.org}</p><p>${x.text}</p></div></div>`).join('');
-});
-
-section('education marks', () => {
-const toPct = m => (m - 50) / 50 * 100;
-document.getElementById('hds').innerHTML = hds.map(([n, m, note]) => `<div class="row"><div class="lab"><b>${n}</b><span>${note || '12 credit points'}</span></div>
-  <div class="scale" role="img" aria-label="${n}: ${m} out of 100"><span class="hd" style="left:${toPct(80)}%"></span><span class="tr"></span>${[50,60,70,80,90,100].map(x => `<span class="tk" style="left:${toPct(x)}%"></span>`).join('')}<span class="now" style="left:${toPct(m)}%;--from:0%"></span></div>
-  <div class="val">${m}<small>High Distinction</small></div></div>`).join('');
-document.getElementById('yrs').innerHTML = yrs.map(([y, a, t], i) => `<div class="yr${i === 2 ? ' top' : ''}"><span>${y} average</span><b>${a}</b><span>${t}</span></div>`).join('');
 });
 
 section('skills', () => {
