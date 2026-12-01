@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dhyey Vyas</title>
-<meta name="description" content="Dhyey Vyas — graduate data and AI engineer in Melbourne. Data pipelines, dashboards and AI agents, each with measured results.">
+<meta name="description" content="Dhyey Vyas — graduate engineer in Melbourne working across data, analytics and AI engineering. Tested pipelines, dashboards and AI agents, each with measured results.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dhyey Vyas — Data & AI Engineer">
-<meta property="og:description" content="Graduate data and AI engineer in Melbourne. Data pipelines, dashboards and AI agents, each with measured results.">
+<meta property="og:title" content="Dhyey Vyas — Data, Analytics & AI Engineer">
+<meta property="og:description" content="Graduate engineer in Melbourne working across data, analytics and AI engineering. Tested pipelines, dashboards and AI agents, each with measured results.">
+<link rel="canonical" href="https://dhyey2901.github.io/">
 <meta property="og:url" content="https://dhyey2901.github.io/">
 <meta property="og:image" content="https://dhyey2901.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dhyey Vyas — Data & AI Engineer">
-<meta name="twitter:description" content="Graduate data and AI engineer in Melbourne. Data pipelines, dashboards and AI agents, each with measured results.">
+<meta name="twitter:title" content="Dhyey Vyas — Data, Analytics & AI Engineer">
+<meta name="twitter:description" content="Graduate engineer in Melbourne working across data, analytics and AI engineering. Tested pipelines, dashboards and AI agents, each with measured results.">
 <meta name="twitter:image" content="https://dhyey2901.github.io/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
@@ -22,8 +23,8 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dhyey Vyas",
-  "jobTitle": "Data and AI Engineer",
-  "description": "Graduate data and AI engineer in Melbourne. Data pipelines, dashboards and AI agents, each with measured results.",
+  "jobTitle": "Data, Analytics and AI Engineer",
+  "description": "Graduate engineer in Melbourne working across data, analytics and AI engineering. Tested pipelines, dashboards and AI agents, each with measured results.",
   "url": "https://dhyey2901.github.io/",
   "image": "https://dhyey2901.github.io/og-image.png",
   "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU" },
@@ -58,13 +59,14 @@ nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:
 @media (min-width:900px){nav{position:sticky;top:0;z-index:5}}
 nav .me{display:flex;align-items:center;text-decoration:none;width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:600;justify-content:center;letter-spacing:.02em;flex:none}
 nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
-nav ul a{text-decoration:none;color:var(--mute);font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);font-size:15px;transition:color .15s ease}
 nav ul a:hover{color:var(--ink)}
 .hero{background:var(--alu);padding-top:clamp(28px,4vw,56px)}
 h1{font-size:clamp(40px,6vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:500;margin:0 0 16px}
 .lead{font-size:clamp(18px,2vw,21px);line-height:1.45;max-width:36em;margin:0 0 20px;text-wrap:pretty}
 .meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:clamp(32px,4vw,48px)}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;background:none;color:inherit;font:inherit;font-weight:500;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;background:none;color:inherit;font:inherit;font-weight:500;cursor:pointer;transition:border-color .15s ease,transform .15s ease}
+.btn:active{transform:scale(.97)}
 .btn.solid{background:var(--ink);color:var(--bg)}
 .btn:hover{border-color:var(--acc)}
 .avail{display:inline-flex;align-items:center;gap:8px;color:var(--mute);margin-left:6px}
@@ -98,7 +100,7 @@ h2.sec{font-size:clamp(30px,4vw,40px);line-height:1.05;letter-spacing:-.025em;fo
 .chips li{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:14px;margin:0!important}
 .proj li b{font-weight:600}
 .figdrop{grid-column:1/-1}
-.figtoggle{cursor:pointer;color:var(--mute);font-size:15px;font-weight:500;padding:6px 0;user-select:none;display:inline-flex;align-items:center;gap:7px;list-style:none}
+.figtoggle{cursor:pointer;color:var(--mute);font-size:15px;font-weight:500;padding:6px 0;user-select:none;display:inline-flex;align-items:center;gap:7px;list-style:none;transition:color .15s ease}
 .figtoggle::-webkit-details-marker{display:none}
 .figtoggle::before{content:'▸';color:var(--acc);display:inline-block;transition:transform .15s ease}
 .figdrop[open] .figtoggle::before{transform:rotate(90deg)}
@@ -106,9 +108,10 @@ h2.sec{font-size:clamp(30px,4vw,40px);line-height:1.05;letter-spacing:-.025em;fo
 .figdrop[open] .figtoggle{margin-bottom:8px}
 .fig{grid-column:1/-1;border:1px solid var(--line);border-radius:16px;background:var(--alu);padding:clamp(16px,2.5vw,28px)}
 .fig h4{margin:0 0 4px;font-size:17px;font-weight:500}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;margin-bottom:16px}
 .fig .sub{margin-bottom:16px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.tabs button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.tabs button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
 .tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chat{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .q{padding:16px 20px;border-bottom:1px solid var(--line);font-weight:500;display:flex;gap:12px}
@@ -142,11 +145,6 @@ h2.sec{font-size:clamp(30px,4vw,40px);line-height:1.05;letter-spacing:-.025em;fo
 .sl label{grid-column:1/-1;font-size:15px}
 .sl output{font-variant-numeric:tabular-nums;text-align:right;font-weight:500}
 input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc);background:none}
-.big{font-size:clamp(44px,7vw,64px);line-height:1;letter-spacing:-.03em;font-weight:500;font-variant-numeric:tabular-nums}
-.stackbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--track);margin:14px 0 8px}
-.stackbar i{display:block;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
 .gate{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
 .gate .ans{font-weight:500;margin:8px 0 0}
 .gaugebar{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--track) 0 35%,color-mix(in oklab,var(--ok) 35%,var(--track)) 35% 100%);margin:12px 0 6px}
@@ -161,7 +159,8 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc);backgr
 .ghcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;overflow-x:auto}
 .ghcard img{display:block;max-width:100%;height:auto;margin:0 auto}
 .ghcard.hidden{display:none}
-.card{border:1px solid var(--line);border-radius:14px;padding:20px}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .15s ease}
+.card:hover{border-color:var(--acc)}
 .card h4{margin:0 0 4px;font-size:18px;font-weight:500}
 .card p{margin:0 0 12px;color:var(--mute)}
 .card .links a{border:none;padding:0;min-height:32px;margin-right:12px}
@@ -199,7 +198,7 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <header class="hero band" id="top">
   <div class="wrap">
     <h1>Dhyey Vyas</h1>
-    <p class="lead">Graduate data and AI engineer in Melbourne. I build tested data pipelines, dashboards and AI agents that cite their sources, and I measure whether they actually work.</p>
+    <p class="lead">Graduate engineer in Melbourne working across data engineering, analytics engineering and AI engineering. I build tested pipelines, dashboards and AI agents — then measure whether they actually work.</p>
     <div class="meta">
       <a class="btn solid" href="#work">See projects</a>
       <a class="btn" href="mailto:dhyeyvyas2003@gmail.com">Email me</a>
@@ -254,7 +253,7 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band" id="education">
   <div class="wrap">
     <h2 class="sec">Education</h2>
-    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026 · GPA 3.2/4.0</p><p class="note" style="margin-top:4px">Credit-weighted average 76.3/100, calculated from the official transcript. RMIT computes a WAM/CWA only for bachelor honours degrees, so there's no official figure for this one.</p></div></div>
+    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026 · GPA 3.2/4.0 · CWA 76.3/100</p></div></div>
     <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Bachelor of Information Technology</h3><p class="org">Dharmsinh Desai University, India · 2020–2024</p></div></div>
     <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Certified documents</h3><p class="org" style="margin-bottom:6px">Testamur, academic transcript and statement of academic completion, issued by RMIT through My eQuals.</p><p style="margin:0">Shared as verified links on request. <a href="mailto:dhyeyvyas2003@gmail.com?subject=Document%20request">Request a copy</a> (dhyeyvyas2003@gmail.com)</p></div></div>
   </div>
@@ -330,6 +329,7 @@ const figShop = `<div class="fig"><h4>The daily DAG</h4>
 
 const figPrism = `<div class="fig"><h4>What the model is allowed to see</h4>
   <p class="sub">Your spreadsheet never leaves the browser. Only a summary crosses the wire.</p>
+  <img class="shot" src="shots/prism.webp" alt="Prism's AI analysis of a sample dataset, showing the written summary and the computed facts beneath it" loading="lazy">
   <div class="zones">
     <div class="zone"><h5>Your browser</h5><ol><li>CSV or Excel parsed with Papaparse and exceljs</li><li>Column types, nulls and stats from every row</li><li>Computed facts: totals, extremes, period changes</li><li>Up to 20 sample rows picked</li></ol></div>
     <div class="wire"><b>Summary + ≤ 20 rows</b>under 256 KB</div>
@@ -338,28 +338,15 @@ const figPrism = `<div class="fig"><h4>What the model is allowed to see</h4>
 
 const figDia = `<div class="fig"><h4>Try the abstention gate</h4>
   <p class="sub">The app only answers when retrieval is confident enough. Drag the confidence to see what happens.</p>
+  <img class="shot" src="shots/diabetes.webp" alt="The Diabetes Clinical Q&A chat interface with sample questions about ADA 2025 guidelines" loading="lazy">
   <div class="tool">
     <div class="sl" style="margin:0"><label for="conf">Retrieval confidence</label><input type="range" id="conf" min="0" max="100" value="62"><output id="confo" for="conf">0.62</output></div>
     <div class="gate"><div class="gaugebar"><span class="th"></span><span class="pt" id="gpt"></span></div><div class="ticks"><span>0</span><span>0.35 threshold</span><span>1</span></div><p class="ans" id="gans"></p></div>
   </div>
   <p class="note">The real system also abstains if the answer's word overlap with the retrieved text is below 0.08. Threshold values are from the repo.</p></div>`;
 
-const figJd = `<div class="fig"><h4>Try the scorer</h4>
-  <p class="sub">JD-Match = 0.30 × semantic + 0.30 × keyword + 0.40 × skill match. Starts on the values from a sample run in the repo.</p>
-  <div class="tool">
-    <div>
-      <div class="sl"><label for="s0">Semantic similarity (MiniLM)</label><input type="range" id="s0" min="0" max="100" step="0.1" value="87.2"><output id="o0">87.2</output></div>
-      <div class="sl"><label for="s1">Keyword overlap (TF-IDF)</label><input type="range" id="s1" min="0" max="100" step="0.1" value="28.6"><output id="o1">28.6</output></div>
-      <div class="sl" style="margin:0"><label for="s2">Skill match rate</label><input type="range" id="s2" min="0" max="100" step="0.1" value="69.2"><output id="o2">69.2</output></div>
-    </div>
-    <div class="gate"><span class="sub" style="margin:0">JD-Match score</span><div class="big" id="jds">62.4</div>
-      <div class="stackbar" id="jdbar"></div>
-      <div class="legend"><span style="--c:#7c8aa5">Semantic</span><span style="--c:#c9a227">Keyword</span><span style="--c:var(--acc)">Skill</span></div>
-      <button class="btn" id="jdr" style="margin-top:14px;min-height:40px">Reset</button></div>
-  </div></div>`;
-
-const FIGS = {figAus, figShop, figPrism, figDia, figJd};
-const linkBtns = l => l.map(([t,u]) => `<a class="btn" href="${resolveLink(u)}" target="_blank" rel="noopener">${t}</a>`).join('');
+const FIGS = {figAus, figShop, figPrism, figDia};
+const linkBtns = l => l.map(([t,u]) => `<a class="btn${t.startsWith('Live') ? ' solid' : ''}" href="${resolveLink(u)}" target="_blank" rel="noopener">${t}</a>`).join('');
 
 section('projects', () => {
 document.getElementById('projects').innerHTML = projects.map(p => `<article class="proj">
@@ -421,21 +408,6 @@ const gate = () => {
     : 'Answers, streaming with chapter citations and a confidence badge.';
 };
 conf.addEventListener('input', gate); gate();
-});
-
-section('JD Lens scorer', () => {
-const W = [0.30, 0.30, 0.40], COL = ['#7c8aa5', '#c9a227', 'var(--acc)'], DEF = [87.2, 28.6, 69.2];
-const sl = [0,1,2].map(i => document.getElementById('s' + i));
-const score = () => {
-  const v = sl.map(s => +s.value);
-  v.forEach((x,i) => document.getElementById('o' + i).textContent = x.toFixed(1));
-  const parts = v.map((x,i) => x * W[i]);
-  document.getElementById('jds').textContent = parts.reduce((a,b) => a + b, 0).toFixed(1);
-  document.getElementById('jdbar').innerHTML = parts.map((p,i) => `<i style="width:${p}%;background:${COL[i]}" title="${p.toFixed(1)} pts"></i>`).join('');
-};
-sl.forEach(s => s.addEventListener('input', score));
-document.getElementById('jdr').addEventListener('click', () => { sl.forEach((s,i) => s.value = DEF[i]); score(); });
-score();
 });
 
 section('also', () => {

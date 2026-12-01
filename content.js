@@ -33,15 +33,11 @@ const projects = [
    points:['358-page clinical guideline split by chapter into 912 chunks, retrieved with <b>BM25</b> plus <b>MiniLM</b> embeddings, reciprocal rank fusion and MMR diversification.',
      'Runs the embeddings on <b>ONNX</b> (about 80 MB instead of 450 MB with PyTorch) so the whole app fits a 512 MB server. Streams cited answers with a confidence badge.',
      'Built to abstain when evidence is thin. <b>86.7% accuracy</b> on answerable questions in an 84-question gold set.'],
-   stack:['Python','Flask','rank-bm25','fastembed','ONNX','Render']},
-  {name:'JD Lens', kind:'NLP job-description and resume fit scorer', links:[['Live demo','https://jd-lens-ahnqxbthuw8t3tdr4mnuaw.streamlit.app/'],['Code','gh:jd-lens']], fig:'figJd',
-   points:['Paste a job description and a resume to get a fit score, a skill-gap breakdown and a four-quadrant verdict.',
-     'Hybrid score: 30% semantic similarity, 30% TF-IDF keyword overlap and 40% skill match, plus a 7-dimension hiring-signal score calibrated across 6 role types.',
-     '<b>FastAPI</b> and <b>Streamlit</b> front ends, Docker Compose, <b>126 tests</b> and GitHub Actions CI on Python 3.11 and 3.12.'],
-   stack:['Python','sentence-transformers','scikit-learn','FastAPI','Streamlit','Docker']}
+   stack:['Python','Flask','rank-bm25','fastembed','ONNX','Render']}
 ];
 
 const also = [
+  {name:'JD Lens', text:'NLP job-description and resume fit scorer. Hybrid score: 30% semantic similarity, 30% TF-IDF keyword overlap and 40% skill match, plus a 7-dimension hiring-signal score calibrated across 6 role types. FastAPI and Streamlit, 126 tests, GitHub Actions CI.', links:[['Live demo','https://jd-lens-ahnqxbthuw8t3tdr4mnuaw.streamlit.app/'],['Code','gh:jd-lens']]},
   {name:'F1 Grid Analysis', text:'R Shiny dashboard over 70+ years of F1 data. Logistic regression shows each grid place further back cuts podium odds by 15–18% (p < 0.001).', links:[['Live demo','https://dhyey2901.shinyapps.io/f1_dashboard'],['Code','gh:f1_dashboard']]},
   {name:'Coccidiosis Detection', text:'VGG16 transfer learning classifying healthy and diseased poultry images at 92.4% accuracy, in a config-driven DVC pipeline with a Flask app.', links:[['Code','gh:Coccidiosis-Classification_Project']]}
 ];
@@ -56,9 +52,9 @@ const xp = [
 ];
 
 const skills = [
-  ['AI and ML','Python, scikit-learn, TensorFlow, Hugging Face, RAG, LLM evaluation, embeddings'],
-  ['Agents','LangGraph, Claude API, tool calling, ChromaDB, BM25, pgvector'],
-  ['Data','SQL, dbt, BigQuery, PostgreSQL, Airflow, pandas, R'],
-  ['Analytics','Power BI, Looker Studio, Excel, R Shiny'],
-  ['Engineering','FastAPI, Flask, Next.js, TypeScript, Docker, GitHub Actions, pytest']
+  ['Programming','Python, SQL, TypeScript, R, FastAPI, Flask, Next.js, pytest'],
+  ['Data Engineering','Airflow, dbt, BigQuery, PostgreSQL, pandas'],
+  ['Analytics & BI','Power BI, Looker Studio, Excel, R Shiny'],
+  ['AI/ML','scikit-learn, TensorFlow, Hugging Face, LangGraph, Claude API, RAG, LLM evaluation, embeddings, ChromaDB, BM25, pgvector'],
+  ['Cloud & DevOps','Docker, GitHub Actions, Vercel, Render']
 ];
