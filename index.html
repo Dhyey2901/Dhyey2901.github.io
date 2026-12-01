@@ -172,10 +172,8 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc);backgr
 .xp h3{font-size:19px;font-weight:500;margin:0 0 2px}
 .xp .org{color:var(--mute);margin:0 0 8px}
 .xp p:last-child{margin:0;max-width:68ch}
-.skills{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 24px;margin:0}
-.skills dt,.skills dd{padding:12px 0;border-top:1px solid var(--line);margin:0}
-.skills dt{font-weight:500}
-.skills dd{color:var(--mute)}
+.skillcat{padding:16px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 24px;align-items:baseline}
+.skillcat h4{margin:0;font-weight:500;font-size:16px}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:24px 48px;align-items:end}
 .contact p{font-size:clamp(20px,2.4vw,26px);line-height:1.35;letter-spacing:-.01em;margin:0;max-width:26em}
 .contact .email{display:block;color:var(--mute);margin-top:12px;font-size:16px;letter-spacing:0}
@@ -256,7 +254,15 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band" id="education">
   <div class="wrap">
     <h2 class="sec">Education</h2>
-    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026 · GPA 3.2/4.0</p><p class="note" style="margin-top:4px">Credit-weighted average 76.3/100, calculated from the official transcript. RMIT computes a WAM/CWA only for bachelor honours degrees, so there's no official figure for this one.</p></div></div>
+    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026</p>
+      <div class="gate" style="margin:16px 0;max-width:22em">
+        <span class="sub" style="margin:0">Cumulative GPA</span>
+        <div class="big">3.2<small style="font-size:18px;color:var(--mute);font-weight:400"> / 4.0</small></div>
+        <div class="scale" role="img" aria-label="Cumulative GPA: 3.2 out of 4.0" style="margin-top:8px"><span class="tr"></span><span class="tk" style="left:0%"></span><span class="tk" style="left:25%"></span><span class="tk" style="left:50%"></span><span class="tk" style="left:75%"></span><span class="tk" style="left:100%"></span><span class="now" style="left:80%;--from:0%"></span></div>
+        <div class="ticks"><span>0</span><span>4.0</span></div>
+      </div>
+      <p class="note">Credit-weighted average 76.3/100, calculated from the official transcript. RMIT computes a WAM/CWA only for bachelor honours degrees, so there's no official figure for this one.</p>
+    </div></div>
     <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Bachelor of Information Technology</h3><p class="org">Dharmsinh Desai University, India · 2020–2024</p></div></div>
     <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Certified documents</h3><p class="org" style="margin-bottom:6px">Testamur, academic transcript and statement of academic completion, issued by RMIT through My eQuals.</p><p style="margin:0">Shared as verified links on request. <a href="mailto:dhyeyvyas2003@gmail.com?subject=Document%20request">Request a copy</a> (dhyeyvyas2003@gmail.com)</p></div></div>
   </div>
@@ -265,7 +271,7 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band" id="skills">
   <div class="wrap">
     <h2 class="sec">Skills</h2>
-    <dl class="skills" id="sk"></dl>
+    <div id="sk"></div>
   </div>
 </section>
 
@@ -449,7 +455,7 @@ document.getElementById('xp').innerHTML = xp.map(x => `<div class="xp"><time>${x
 });
 
 section('skills', () => {
-document.getElementById('sk').innerHTML = skills.map(([k,v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
+document.getElementById('sk').innerHTML = skills.map(([k,v]) => `<div class="skillcat"><h4>${k}</h4><ul class="chips" aria-label="${k}">${v.split(', ').map(s => `<li>${s}</li>`).join('')}</ul></div>`).join('');
 });
 </script>
 </body>
