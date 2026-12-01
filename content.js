@@ -4,12 +4,18 @@ const REPLAY = [{"tab": "One meeting", "q": "What rate cut did the RBA make in M
 
 /* results board */
 const results = [
-  {p:'AusEcon', m:'Retrieval hit rate, top-5', from:36, to:91, max:100, val:'36% → 91%', note:'date-aware chunks + filters'},
-  {p:'AusEcon', m:'Answerable questions correct', to:100, max:100, val:'35 / 35', note:'and 5 / 5 out-of-scope declined'},
-  {p:'Prism', m:'AI claim accuracy', to:95.8, max:100, val:'95.8%', note:'46 of 48 checks'},
-  {p:'Diabetes Q&A', m:'Accuracy on answerable questions', to:86.7, max:100, val:'86.7%', note:'84-question gold set'},
-  {p:'ShopPulse', m:'Churn model ROC-AUC', from:1, to:0.685, max:1, val:'1.00 → 0.685', note:'removed a leaking feature'},
-  {p:'ShopPulse', m:'Postgres order lookup', from:29.1, to:0.32, max:30, val:'29.1 → 0.32 ms', note:'two indexes, ~91× faster'}
+  {p:'AusEcon', m:'Retrieval hit rate, top-5', from:36, to:91, max:100, val:'36% → 91%', note:'date-aware chunks + filters',
+   d:'Share of 40 hand-verified questions where the top-5 retrieved chunks contained the right passage from the RBA minutes. Raised by adding date-aware chunking and filters.'},
+  {p:'AusEcon', m:'Answerable questions correct', to:100, max:100, val:'35 / 35', note:'and 5 / 5 out-of-scope declined',
+   d:'On the same 40-question set (10 multi-hop), an LLM judge scored every in-scope answer against a hand-verified reference, and the agent correctly declined all 5 out-of-scope questions.'},
+  {p:'Prism', m:'AI claim accuracy', to:95.8, max:100, val:'95.8%', note:'46 of 48 checks',
+   d:'46 of 48 hand-checked factual claims in Prism’s AI-written analyses matched the underlying spreadsheet data exactly, across several hand-checked datasets.'},
+  {p:'Diabetes Q&A', m:'Accuracy on answerable questions', to:86.7, max:100, val:'86.7%', note:'84-question gold set',
+   d:'Accuracy on the questions the system judged answerable, from an 84-question gold set written against the ADA Standards of Care 2025.'},
+  {p:'ShopPulse', m:'Churn model ROC-AUC', from:1, to:0.685, max:1, val:'1.00 → 0.685', note:'removed a leaking feature',
+   d:'The first churn model scored a suspicious 1.00 ROC-AUC because a feature leaked the label. Removing it gave an honest 0.685 (precision 0.945, recall 0.347) on the held-out test set.'},
+  {p:'ShopPulse', m:'Postgres order lookup', from:29.1, to:0.32, max:30, val:'29.1 → 0.32 ms', note:'two indexes, ~91× faster',
+   d:'Query time for a sample order-lookup query against the orders table, measured before and after adding two targeted indexes.'}
 ];
 
 /* project figures are templates, kept as string ids here; index.html maps the id to the markup it builds */

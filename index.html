@@ -55,8 +55,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1160px;margin:0 auto}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:color-mix(in oklab,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-@media (min-width:900px){nav{position:sticky;top:0;z-index:5}}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:color-mix(in oklab,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 nav .me{display:flex;align-items:center;text-decoration:none;width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:600;justify-content:center;letter-spacing:.02em;flex:none}
 nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;color:var(--mute);font-size:15px;transition:color .15s ease}
@@ -187,11 +186,13 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
   <a class="me" href="#top" aria-label="Dhyey Vyas — home">DV</a>
   <ul>
     <li><a href="#work">Projects</a></li>
-    <li><a href="#github">GitHub</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="Dhyey_Vyas_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    <li><a href="https://github.com/Dhyey2901" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/dhyeyuvyas" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:dhyeyvyas2003@gmail.com">Email</a></li>
   </ul>
 </nav>
 
@@ -219,7 +220,12 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band" id="work">
   <div class="wrap">
     <h2 class="sec">Projects</h2>
-    <div id="projects"></div>
+    <div id="projects"><noscript>
+      <article><h3>AusEcon</h3><p>Agentic RAG over Reserve Bank of Australia board minutes. 53 RBA board minutes parsed into 2,258 chunks, hybrid search (ChromaDB + BM25) and a LangGraph agent on Claude Sonnet. 35/35 hand-verified questions answered correctly, retrieval hit rate raised from 36% to 91%. <a href="https://github.com/Dhyey2901/AusEcon">Code</a></p></article>
+      <article><h3>ShopPulse</h3><p>E-commerce data pipeline and churn model. Airflow DAG loads data into BigQuery; 12 dbt models and 66 tests build sales, funnel and customer marts. Caught a label-leakage bug, shipped an honest 0.685 ROC-AUC model, and cut a Postgres order lookup from 29.1ms to 0.32ms. <a href="https://github.com/Dhyey2901/ShopPulse">Code</a></p></article>
+      <article><h3>Prism</h3><p>AI data reporting app, live in production. Upload a spreadsheet for an AI-written analysis with charts, a PDF report and follow-up chat, with every AI claim checked against code-computed facts. 95.8% claim accuracy, 103 tests. <a href="https://prismanalytics.app">Live site</a> · <a href="https://github.com/Dhyey2901/prism">Code</a></p></article>
+      <article><h3>Diabetes Clinical Q&amp;A</h3><p>RAG over the ADA Standards of Care 2025. Retrieves cited answers from the guideline and abstains when evidence is thin. 86.7% accuracy on an 84-question gold set. <a href="https://diabetes-rag.onrender.com">Live demo</a> · <a href="https://github.com/Dhyey2901/diabetes-rag">Code</a></p></article>
+    </noscript></div>
     <div class="also" id="also"></div>
   </div>
 </section>
@@ -246,23 +252,32 @@ nav{flex-wrap:nowrap}nav ul{flex:1 1 0%;flex-wrap:nowrap;overflow-x:auto;min-wid
 <section class="band alu" id="experience">
   <div class="wrap">
     <h2 class="sec">Experience</h2>
-    <div id="xp"></div>
+    <div id="xp"><noscript>
+      <p><b>Machine Learning Capstone, Geospatial AI</b> — Prodegee · RMIT industry capstone (Mar–Jul 2026). Detected facilities and compounds from satellite imagery for an energy-access case study in Sub-Saharan Africa using GeoPandas, QGIS and Google Earth Engine; led the team's final two delivery cycles.</p>
+      <p><b>Data Analytics Intern</b> — Reliance Industries, India (Dec 2023–Mar 2024). Analysed 22+ workforce factors behind attrition with EDA and predictive models; built Power BI dashboards for HR decision-makers.</p>
+      <p><b>Event Operations Supervisor</b> — GEMA Group, Melbourne (Mar 2025–now). Supervises staff at major events including the Australian Open and the Formula 1 Grand Prix.</p>
+    </noscript></div>
   </div>
 </section>
 
 <section class="band" id="education">
   <div class="wrap">
     <h2 class="sec">Education</h2>
-    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026 · GPA 3.2/4.0 · CWA 76.3/100</p></div></div>
+    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Master of Data Science, with Distinction</h3><p class="org">RMIT University · completed 13 July 2026 · conferred 31 July 2026 · GPA 3.2/4.0 · CWA 76.3/100</p><p style="margin:6px 0 0;color:var(--mute);font-size:14px">Testamur and transcript <a href="mailto:dhyeyvyas2003@gmail.com?subject=Document%20request">available on request</a>.</p></div></div>
     <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Bachelor of Information Technology</h3><p class="org">Dharmsinh Desai University, India · 2020–2024</p></div></div>
-    <div class="xp" style="grid-template-columns:minmax(0,1fr)"><div><h3>Certified documents</h3><p class="org" style="margin-bottom:6px">Testamur, academic transcript and statement of academic completion, issued by RMIT through My eQuals.</p><p style="margin:0">Shared as verified links on request. <a href="mailto:dhyeyvyas2003@gmail.com?subject=Document%20request">Request a copy</a> (dhyeyvyas2003@gmail.com)</p></div></div>
   </div>
 </section>
 
 <section class="band" id="skills">
   <div class="wrap">
     <h2 class="sec">Skills</h2>
-    <div id="sk"></div>
+    <div id="sk"><noscript>
+      <p><b>Programming:</b> Python, SQL, TypeScript, R, FastAPI, Flask, Next.js, pytest</p>
+      <p><b>Data Engineering:</b> Airflow, dbt, BigQuery, PostgreSQL, pandas</p>
+      <p><b>Analytics &amp; BI:</b> Power BI, Looker Studio, Excel, R Shiny</p>
+      <p><b>AI/ML:</b> scikit-learn, TensorFlow, Hugging Face, LangGraph, Claude API, RAG, LLM evaluation, embeddings, ChromaDB, BM25, pgvector</p>
+      <p><b>Cloud &amp; DevOps:</b> Docker, GitHub Actions, Vercel, Render</p>
+    </noscript></div>
   </div>
 </section>
 
@@ -299,7 +314,7 @@ document.getElementById('rows').innerHTML = results.map(r => {
   const lo = Math.min(t, f), hi = Math.max(t, f);
   const ticks = [0,25,50,75,100].map(x => `<span class="tk" style="left:${x}%"></span>`).join('');
   const was = r.from === undefined ? '' : `<span class="was" style="left:${f}%" title="Before"></span>`;
-  return `<div class="row"><div class="lab"><b>${r.p}</b><span>${r.m}</span></div>
+  return `<div class="row" title="${esc(r.d)}"><div class="lab"><b>${r.p}</b><span>${r.m}</span></div>
     <div class="scale" role="img" aria-label="${r.m}: ${r.val}"><span class="tr"></span>${ticks}<span class="seg" style="left:${lo}%;width:${hi-lo}%"></span>${was}<span class="now" style="left:${t}%;--from:${f}%"></span></div>
     <div class="val">${r.val}<small>${r.note}</small></div></div>`;
 }).join('');
